@@ -1,4 +1,5 @@
 # Gradle, IDE
+.env
 app/.gradle/
 app/build/
 .gradle/
